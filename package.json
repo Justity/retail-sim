@@ -1,0 +1,17 @@
+{
+  "name": "retail-sim-kiosk-to-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Интерактивная экономическая игра «От ларька до торговой сети» с учётом операций, автоматизацией и адаптацией спроса",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/engine.test.mjs",
+    "verify:e2e": "python3 scripts/verify_browser.py",
+    "export:ai-history": "python3 scripts/export_ai_history.py",
+    "check:privacy": "node scripts/check_privacy.mjs",
+    "verify:all": "npm test && npm run verify:e2e && npm run check:privacy"
+  },
+  "dependencies": {}
+}
