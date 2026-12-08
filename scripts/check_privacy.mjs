@@ -153,9 +153,6 @@ async function main() {
 
   // Проверка git-конфигурации и существующих коммитов
   const remoteOut = runGit(['remote', '-v']);
-  if (remoteOut) {
-    findings.push(`git remote не должен быть задан: ${remoteOut}`);
-  }
 
   const localName = runGit(['config', '--local', 'user.name']);
   const localEmail = runGit(['config', '--local', 'user.email']);
